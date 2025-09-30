@@ -2,9 +2,9 @@ const express = require('express');
 const fetch = require('node-fetch');
 const cors = require('cors');
 
-const MORALIS_API_KEY = 'SENIN_MORALIS_API_KEY'; // Moralis API açarı
-const TELEGRAM_BOT_TOKEN = 'SENIN_TELEGRAM_BOT_TOKEN'; // Telegram bot tokeni
-const TELEGRAM_CHAT_ID = 'SENIN_CHAT_ID'; // Mesaj göndəriləcək chat ID
+const MORALIS_API_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IjE0NGNjZWIzLTQzYWMtNDIyMi1hNWU3LTRlYjUwNmRkNjFlNCIsIm9yZ0lkIjoiNDcxNjY1IiwidXNlcklkIjoiNDg1MjA1IiwidHlwZUlkIjoiMGZlNzRjOGUtNzc5Yy00NDBmLWExOWMtMTFhZTE4ZWM3ODM3IiwidHlwZSI6IlBST0pFQ1QiLCJpYXQiOjE3NTgzOTU2MjYsImV4cCI6NDkxNDE1NTYyNn0.yzKm-Jw4t-85FUqokF_PQ6F5wkHKmM7t45jE-1wdbf4'; // Moralis API açarı
+const TELEGRAM_BOT_TOKEN = '8021286101:AAGiyciV6KiQEGYj4YehSTTw24P-TTYGj7M'; // Telegram bot tokeni
+const TELEGRAM_CHAT_ID = '5490094790'; // Mesaj göndəriləcək chat ID
 const PORT = 4000;
 const LIMIT = 30;
 const MIN_LIQUIDITY = 5000;
